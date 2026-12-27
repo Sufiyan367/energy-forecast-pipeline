@@ -1,0 +1,42 @@
+{
+  "rows": 19591,
+  "features": 36,
+  "split": {
+    "train": 13713,
+    "val": 2939,
+    "test": 2939
+  },
+  "models": {
+    "Naive_Lag10m": {
+      "mae": 26.72,
+      "rmse": 66.79,
+      "r2": 0.4611
+    },
+    "Naive_Lag24h": {
+      "mae": 52.62,
+      "rmse": 109.59,
+      "r2": -0.4511
+    },
+    "Ridge": {
+      "mae": 27.14,
+      "rmse": 61.24,
+      "r2": 0.5469
+    },
+    "RandomForest": {
+      "mae": 79.08,
+      "rmse": 125.21,
+      "r2": -0.8944
+    },
+    "HistGBM_raw": {
+      "mae": 33.9,
+      "rmse": 65.15,
+      "r2": 0.4871
+    },
+    "HistGBM_log1p": {
+      "mae": 26.24,
+      "rmse": 60.53,
+      "r2": 0.5573
+    }
+  },
+  "best_model": "HistGBM_log1p"
+}
